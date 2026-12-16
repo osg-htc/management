@@ -91,11 +91,6 @@ of a special topic, which will be announced in advance.
 
 ### Upcoming Meetings
 
--   2026-11-18 - [OSG ED Update](https://docs.google.com/presentation/d/1RMxuGO3LtDMcIFu9yoPhjlGuIJo0wNM6/edit?usp=drive_web&ouid=113776610310522774757&rtpof=true) (Peter Couvares)
--   2026-11-25 - Cancelled (Thanksgiving)
--   2026-12-02 - Machine Learning (Ian Ross + Tony Gitter)
--   2026-12-09 - Town Hall
--   2026-12-16 - Network Monitoring (Shawn McKee)
 -   2026-12-23 - Cancelled (Christmas)
 -   2026-12-30 - Cancelled (New Years)
 -   2027-01-06 - Campus Services (Tim Cartwright)
@@ -112,6 +107,11 @@ of a special topic, which will be announced in advance.
 Past meetings are listed newest to oldest.
 Blank lines separate cycles of team presentations.
 
+-   2026-12-16 - [Network Monitoring](https://docs.google.com/presentation/d/1WoKv8LxZu3BEyLh2aMtCirch6jRKd4j4rOEAf34B-E0/) (Shawn McKee)
+-   2026-12-09 - Town Hall
+-   2026-12-02 - Machine Learning (Ian Ross + Tony Gitter)
+-   2026-11-25 - Cancelled (Thanksgiving)
+-   2026-11-18 - [OSG ED Update](https://docs.google.com/presentation/d/1RMxuGO3LtDMcIFu9yoPhjlGuIJo0wNM6/edit?usp=drive_web&ouid=113776610310522774757&rtpof=true) (Peter Couvares)
 -   2026-11-11 - [Discussion: AI Best Practices for Non-Developers](https://docs.google.com/presentation/d/1Pcae1JUsPYqsqJyGevOXMqZRSZlZEDZrm3ZMh2EZIbs/edit?slide=id.p#slide=id.p) (Brian Lin)
 -   2026-11-04 - Town Hall (Brian Bockelman - [Data Access Point](https://drive.google.com/drive/folders/1eE5a_hmqnyNm4-8qQeTt3eVRp3RtZyP-))
 -   2026-10-28 - Teaching-Centric Institutions (Jason Simms)
