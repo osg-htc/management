@@ -26,6 +26,7 @@ Project, as well as contributions from OSG Consortium members.
 Current Executive Team members:
 
 * Peter Couvares, LIGO laboratory - Caltech, OSG Executive Director
+* Shawn McKee, University of Michigan, OSG Council Chair
 * Frank Würthwein, University of California San Diego, Former OSG Executive Director
 * Miron Livny, University of Wisconsin&ndash;Madison, OSG Technical Director and PI
 * Brian Bockelman, Morgridge Institute for Research, OSG Services and Technology lead
@@ -33,7 +34,7 @@ Current Executive Team members:
 * Derek Weitzel, University of Nebraska–Lincoln, Campus, NRP, and HEP representative
 * Jérôme Lauret, Brookhaven National Laboratory, Nuclear Physics representative
 * Mark Krenz, Indiana University, OSG Security lead
-* Liz Sexton-Kennedy, Fermi National Accelerator Laboratory, Fermilab representative, OSG Council chair
+* Liz Sexton-Kennedy, Fermi National Accelerator Laboratory, Fermilab representative, Previous OSG Council chair
 * Mark Neubauer, University of Illinois at Urbana-Champaign, HEP representative
 * Rob Gardner, University of Chicago, OSG Collaboration Support
 * Tim Cartwright, University of Wisconsin&ndash;Madison, OSG Campus Coordinator
